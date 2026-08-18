@@ -83,3 +83,4 @@ To run the full end-to-end test suite testing database setup, RAG retrieval, IPC
 cd backend
 python verify_system.py
 ```
+# IPC.AI
